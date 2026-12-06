@@ -57,18 +57,19 @@ h1{
 #deegan{
     border-radius: 50%;
     border: solid 10px #17212B;
-    grid-column: 3/4;
+    grid-column: 2/3;
 }
 #aboutdescript{
     display: block;
     justify-self: center;
-    grid-column:  5/8;
-    font-size: xx-large;
-    margin-top: 80px;
+    grid-column:  5/9;
+    font-size: x-large;
+    margin-top: 200px;
     background-color: #7D9A86;
     text-align: center;
-    padding: 40px;
+    padding: 20px;
     border-radius: 20px;
+    height: 280px;
 }
 .bake{
     display: block;
@@ -78,7 +79,7 @@ h1{
     display: block;
     justify-self: left;
     margin-right: -200px;
-    margin-left: 400px;
+    margin-left: 300px;
 }
 #baking{
     display: block;
@@ -86,7 +87,7 @@ h1{
     margin-top: 80px;
     margin-bottom: -200px;
     padding: 20px;
-    margin-right: 400px;
+    margin-right: 150px;
     width:600px;
 }
 .organizer{
@@ -131,7 +132,7 @@ h1{
     display: block;
     justify-self: left;
     height: 400px;
-    margin-left: 350px;
+    margin-left: 150px;
 }
 .bakebutton{
     display: block;
@@ -141,7 +142,7 @@ h1{
     background-color: #D86645;
     font-size: xx-large;
     font-family: "Space Grotesk", sans-serif;
-    margin-right: 500px;
+    margin-right: 200px;
     border-radius: 20px;
     padding-left: 80px;
     padding-right: 80px;
