@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Permanent+Marker&display=swap');   
+
+body{
+    background-color: #F3FFB6;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    display: grid;
+    grid-template-columns: 1fr 5fr 1fr;
+    grid-template-rows: auto 1fr auto;
+}
+h1, h2, h3, h4, h5, h6{
+    font-family: "Permanent Marker";
+}
+p, a{
+    font-family: "comic relief";
+}
+img{
+    width: 40px;
+}
+.logo{
+    width: 100px;
+}
+/* Header */
+header{
+    display: grid;
+    grid-template-columns: 2fr 5fr 2fr;
+    background-color: #06393D;
+    max-width: 100%;
+    height: 100px;
+    position: sticky;
+    top: 0;
+    grid-column: 1/4;
+    border-bottom: 5px solid black;
+    box-shadow: 0 0 10px;
+}
+header a{
+    align-self: center;
+    justify-self: end;
+    font-weight: bold;
+    color: #DCCFEC;
+}
+.nava a{
+    padding: 38px;
+}
+.nava a:hover{
+    background-color: #37123C;
+    padding: 38px;
+    margin: 0;
+    font-weight: bold;
+}
+header nav{
+    text-decoration: none;
+    display: flex;
+    justify-content: space-around;
+}
+a{
+    text-decoration: none;
+}
+
+/* Menu and body - main page*/
+main{
+    display: grid;
+    grid-template-columns: 1fr 5fr 1fr;
+    grid-column: 2/3;
+    place-items: center;
+}
+.fronttext{
+    display: grid;
+    grid-column: 2/3;
+    text-align: center;
+}
+.fronttext h1{
+    font-size: 70px;
+    margin: 5% 0 0 0;
+}
+.fronttext p{
+    background-color: #DCCFEC;
+    padding: 5%;
+    border: 5px solid;
+    box-shadow: 0px 0px 10px;
+}
+.links{
+    display: grid;
+    justify-content: space-evenly;
+    grid-template-columns: 1fr;
+    background-color: #DCCFEC;
+    padding: 3%;
+    border: 5px solid;
+    box-shadow: 0px 0px 10px;
+}
+.links h2{
+    grid-column: 1/2;
+    margin: 0;
+    font-size: 40px;
+}
+.spacelinks{
+    display: flex;
+    padding: 5px;
+    justify-content: space-evenly;
+} 
+/* Box for library */
+#dropbox{
+    margin: 10px 0 0 0;
+    max-width: 100%;
+    grid-column: 1/4;
+    background-color: #DCCFEC;
+    display: inline-block;
+    cursor: pointer;
+    display: grid;
+    grid-template-columns: 4fr 3fr;
+    grid-template-rows: 1fr 4fr;
+    border: 5px solid;
+    box-shadow: 5px 5px 20px;
+}
+#dropbox img{
+    grid-column: 2/3;
+    justify-self: right;
+    grid-row: 1/3;
+    border: 2px solid black;
+}
+img.top {
+    width: 100%;
+}
+#dropbox h2, p{
+    grid-column: 1/2;
+}
+#dropbox h2{
+    font-size: 40px;
+    justify-self: center;
+}
+#dropbox p{
+    margin: 3%;
+    font-size: 30px;
+}
+.preview{
+    display: none;
+    padding: 5px;
+    box-shadow: 0 0 3px black;
+    background-color: #06393D;
+    cursor: default;
+    grid-column: 1/3;
+    grid-template-columns: 3fr 1fr;
+    color: #DCCFEC ;
+}
+.previewlinks{
+    grid-column: 1/2;
+}
+.preview h3{
+    margin-left: 10px;
+}
+.preview a{
+    color: #DCCFEC;
+    margin-left: 10px;
+}
+.preview img{
+    width: 50px;
+    box-shadow: 0 0 3px black;
+}
+.preview .postcard{
+    width: 480px;
+}
+.show{
+    display: grid;
+    
+}
+
+/* Footer */
+footer{
+    grid-column: 1/4;
+    grid-row: 3/4;
+    display: grid;
+    grid-template-columns: 3fr 2fr 3fr;
+    background-color: #06393D;
+    width: 100%;
+    height: 100%;
+    border-top: 5px solid black;
+    box-shadow: 0 0 5px;
+    margin-top: 10px;
+}
+.middle{
+    place-self: center;
+}
+.middle img{
+    width: 100px;
+    padding: 0 0 25% 0;
+}
+.endtext{
+    margin: 3% 3% 0% 5%;
+    display: flex;
+}
+.endtext h4{
+    text-align: left;
+    font-size: 30px;
+}
+.endtext p{
+    text-align: left;
+    font-size: 16px;
+}
+.footlink{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+/* Comic page */
+.scrollbox{
+    display: none;
+    grid-column: 1/4;
+}
+.scrollbox.show{
+    display: block;
+}
+img.comic{
+    width: 100%;
+}
+.scrollbox h2{
+    text-align: center;
+    font-size: 60px;
+    margin: 0;
+}
+.scrollbox h3{
+    text-align: center;
+    font-size: 30px;
+    margin: 0;
+}
+.left{
+    left: 0;
+    top: 40%;
+    margin: 20px;
+    font-size: 50px;
+}
+.right{
+    right: 0;
+    top: 40%;
+    margin: 20px;
+    font-size: 50px;
+}
+button{
+    background-color: #06393D;
+    border-radius: 20px;
+    border: 3px solid black;
+    box-shadow: 0 0 10px black;
+    grid-column: 1/4;
+    width: 10%;
+    height: 100px;
+    position: fixed;
+    color: white;
+    font-weight: bold;
+    font-family: "Permanent Marker";
+}
+button:hover{
+    background-color: #37123C;
+}

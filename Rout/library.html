@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <title>Lime Green Otter | Comics</title>
+</head>
+
+<body>
+    <header>
+        <a href="index.html">
+        <img class="logo" src="images/logo.png" alt="My Logo"></a>
+    <nav class="nava">
+      <a href="index.html">Home</a>
+      <a href="library.html">Library</a>
+    </nav>
+    </header>
+    
+  <main id="library-box">
+    <section id="dropbox">
+      <img class="top" src="images/Cat-Cover.png" alt="Sweater Cat">
+      <h2>Sweater Cat</h2>
+      <p>Sweater Cat is a lighthearted comic in the scroll format, in a doodle style to mimic those newspaper comics but with an almost meme like twist. It's a cat that has a magic sweater, it's as simple as that. </p>
+      <div id="episode1"  class="preview">
+        <div class="previewlinks">
+        <h3 class="sub">Episode 1</h3>
+          <img src="images/Cat-Thumbnail.png" alt="ep1">
+          <a href="comic_strip.html#ep1p1">Chapter 1</a>
+          <a href="comic_strip.html#ep1p2">Chapter 2</a>
+        <h3>Episode 2</h3>
+          <img src="images/Cat-Thumbnail.png" alt="Ep2">
+          <a href="comic_strip.html#ep2">Chapter 1</a>  
+        <h3>Episode 3</h3>
+          <img src="images/Cat-Thumbnail.png" alt="Ep3">
+          <a href="comic_strip.html#ep3">Chapter 1</a>
+        <h3>Episode Headphones</h3>
+          <img src="images/Cat-Thumbnail.png" alt="Ep headphones">
+          <a href="comic_strip.html#ephead1">Chapter 1</a>
+          <a href="comic_strip.html#ephead2">Chapter 2</a>
+        </div>
+        <img class="postcard" src="images/postcard1.jpeg" alt="postcard">
+      </div>
+    </section>
+  </main>
+    
+  <footer class="sticky">   
+    <section class="endtext">
+      <h4>Lime Green Otter's Comics</h4>
+      <p> &copy; 2026</p>
+      </section>
+    <section class="middle">
+      <a href="index.html"><img class="logo" src="images/logo.png" alt="My Logo"></a></section>
+    <section class="footlink">
+        <a href="https://www.twitch.tv/limegreenotter"><img src="images/twitch-logo.webp" alt="Twitch Logo"></a>
+        <a href="https://limegreenotter.itch.io/"><img src="images/itchio.jpg" alt="Itch.io Logo"></a>
+        <a href="https://www.youtube.com/@LimeGreenOtter"><img src="images/Youtube_logo.png" alt="Youtube"></a>
+      </section>
+  </footer>
+
+<script>
+const ep1 = document.getElementById("dropbox")
+const preview = document.getElementById("episode1")
+
+ep1.addEventListener("click", function() {
+  preview.classList.toggle("show")
+})
+preview.addEventListener("click", function(event){
+  event.stopPropagation()
+})
+</script>
+</body>
+</html>
