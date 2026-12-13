@@ -288,3 +288,37 @@ h3{
   z-index: 4;
   color: #2bc016;
 }
+
+#crhead{
+  text-align: center;
+  font-size: xx-large;
+  display: block;
+  justify-self: center;
+  color: #395e66;
+}
+#crbody{
+  text-align: center;
+  font-size: larger;
+  background-color: aliceblue;
+  padding: 20px;
+  width: 500px;
+  display: block;
+  justify-self: center;
+  border-radius: 20px;
+}
+
+#clientwebbutton{
+  width: 300px;
+  height: 100px;
+  text-align: center;
+  font-size: x-large;
+  font-family: "Cherry Bomb One", sans-serif;
+  
+  text-decoration: none;
+  border: 2px solid #395e66;
+  background-color: #395e66;
+  border-radius: 20px;
+  margin: 40px;
+  display: block;
+  justify-self: center;
+}
